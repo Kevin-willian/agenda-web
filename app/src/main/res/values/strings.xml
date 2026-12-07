@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Agenda Telefônica</string>
+
+    <string name="titulo_buscar">Buscar contato na WEB</string>
+    <string name="titulo_listar">Listar contatos da WEB</string>
+    <string name="titulo_inserir">Inserir contato na WEB</string>
+    <string name="titulo_remover">Remover contato da WEB</string>
+    <string name="titulo_atualizar">Atualizar contato na WEB</string>
+
+    <string name="buscar">Buscar</string>
+    <string name="listar">Listar</string>
+    <string name="inserir">Inserir</string>
+    <string name="remover">Remover</string>
+    <string name="atualizar">Atualizar</string>
+    <string name="voltar">Voltar</string>
+
+    <string name="hint_id">ID do contato</string>
+    <string name="hint_nome">Nome</string>
+    <string name="hint_telefone">Telefone</string>
+
+    <string name="nome_vazio">Nome:</string>
+    <string name="telefone_vazio">Telefone:</string>
+</resources>
